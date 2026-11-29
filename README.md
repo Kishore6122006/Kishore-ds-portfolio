@@ -64,6 +64,19 @@ Each project has its own folder with code, dataset, and insights.
 
 ---
 
+## 🛠️ Skills & Projects
+
+- [🐍 Python](YOUR_PYTHON_REPOSITORY_LINK)
+- [🗄️ SQL](YOUR_SQL_REPOSITORY_LINK)
+- [📊 Excel](YOUR_EXCEL_REPOSITORY_LINK)
+- [📈 Power BI](YOUR_POWERBI_REPOSITORY_LINK)
+- [📉 Data Analysis & Visualization](YOUR_DATA_ANALYSIS_REPOSITORY_LINK)
+- [🤖 Machine Learning](YOUR_ML_REPOSITORY_LINK)
+- [🧮 Statistics](YOUR_STATISTICS_REPOSITORY_LINK)
+- [🧠 Artificial Intelligence](YOUR_AI_REPOSITORY_LINK)
+- [🔗 Git & GitHub](YOUR_GITHUB_LINK)
+- [📓 Jupyter Notebook](YOUR_JUPYTER_REPOSITORY_LINK)
+  
 ## 📫 Contact
 - **GitHub:** https://github.com/Kishore6122006   
 - **LinkedIn:** https://www.linkedin.com/in/kishore-d-916483271  
