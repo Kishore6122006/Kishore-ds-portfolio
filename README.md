@@ -81,6 +81,6 @@ Each project has its own folder with code, dataset, and insights.
 - **GitHub:** https://github.com/Kishore6122006   
 - **LinkedIn:** https://www.linkedin.com/in/kishore-d-916483271  
 - **Email:** Kishorecollege29@gmail.com  
-📺 **YouTube Channel:** [Data to Intelligence](https://www.youtube.com/@DataToIntelligenceAI)
+- **YouTube Channel:** [Data to Intelligence](https://www.youtube.com/@DataToIntelligenceAI)
 ---
 ⭐ If you like this portfolio, feel free to star the repo and explore the projects!
