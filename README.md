@@ -67,7 +67,7 @@ Each project has its own folder with code, dataset, and insights.
 ## 🛠️ Skills & Projects
 
 - [🐍 Python](YOUR_PYTHON_REPOSITORY_LINK)
-- [🗄️ SQL](YOUR_SQL_REPOSITORY_LINK)
+- [🗄️ SQL](https://github.com/Kishore6122006/SQL-PROJECTS)
 - [📊 Excel](YOUR_EXCEL_REPOSITORY_LINK)
 - [📈 Power BI](YOUR_POWERBI_REPOSITORY_LINK)
 - [📉 Data Analysis & Visualization](YOUR_DATA_ANALYSIS_REPOSITORY_LINK)
@@ -81,6 +81,6 @@ Each project has its own folder with code, dataset, and insights.
 - **GitHub:** https://github.com/Kishore6122006   
 - **LinkedIn:** https://www.linkedin.com/in/kishore-d-916483271  
 - **Email:** Kishorecollege29@gmail.com  
-
+📺 **YouTube Channel:** [Data to Intelligence](https://www.youtube.com/@DataToIntelligenceAI)
 ---
 ⭐ If you like this portfolio, feel free to star the repo and explore the projects!
